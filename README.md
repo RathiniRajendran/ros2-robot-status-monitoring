@@ -99,12 +99,3 @@ ros2 topic info /robot_1/status
 ros2 topic hz /robot_1/status
 ros2 topic echo /robot_1/status
 ```
-
-## Learning Outcomes
-
-- Ubuntu and ROS 2 setup.
-- ROS 2 node development using Python.
-- Publisher and subscriber communication.
-- Topic inspection and monitoring.
-- Package creation and workspace building.
-- Robot status monitoring and alert generation.
