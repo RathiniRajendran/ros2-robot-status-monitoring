@@ -100,10 +100,6 @@ ros2 topic hz /robot_1/status
 ros2 topic echo /robot_1/status
 ```
 
-## Screenshots
-
-See `docs/screenshots/` for practical implementation evidence.
-
 ## Learning Outcomes
 
 - Ubuntu and ROS 2 setup.
